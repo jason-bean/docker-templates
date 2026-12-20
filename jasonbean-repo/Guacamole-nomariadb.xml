@@ -19,7 +19,7 @@
   <Category>Network:Management Network:Other</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL/>
-  <Icon>http://i.imgur.com/eflpez4.png</Icon>
+  <Icon>https://raw.githubusercontent.com/jason-bean/docker-templates/master/images/shared-eflpez4-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <DonateText>Donate To Author</DonateText>
